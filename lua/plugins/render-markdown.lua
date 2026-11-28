@@ -12,10 +12,20 @@ return {
     code = {
       sign = false,
       width = "block",
-      right_pad = 1,
+      border = "thin",
+      left_pad = 1,
+      right_pad = 2,
     },
     heading = {
       sign = false,
+      icons = { "󰲡 ", "󰲣 ", "󰲥 ", "󰲧 ", "󰲩 ", "󰲫 " },
+      border = true,
+    },
+    checkbox = {
+      enabled = true,
+    },
+    pipe_table = {
+      preset = "round",
     },
   },
   config = function(_, opts)
